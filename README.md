@@ -1,6 +1,8 @@
 # garages3
 Instruções para rodar o garages3 em docker.
 
+## Desenvolvimento
+Em breve estará disponível uma interface gráfica de administração: https://nlnet.nl/project/Garage-AdminUI/
 
 ## Configurações
 - Defina as variáveis no arquivo `garage.toml`:
