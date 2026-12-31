@@ -1,6 +1,6 @@
 services:
   garage:
-    image: dxflrs/garage:v2.3.0
+    image: dxflrs/garage:v2.6.0
     network_mode: "host"
     restart: unless-stopped
     volumes:
